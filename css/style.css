@@ -1,0 +1,245 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e6;
+}
+
+body {
+    min-height: 100vh;   /* important */
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+}
+
+.navbar {
+    width: 100%;
+    background-color: #6b4f3b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+.hero {
+    width: 100%;
+    height: 300px;
+    background: url("/‫images/bread.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 48px;
+    font-family: 'Playfair Display', serif;
+    background: rgba(0,0,0,0.5);
+    padding: 15px 25px;
+    border-radius: 10px;
+}
+
+
+.image-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.image-row img {
+    width: 100%;
+    height: auto;
+    max-height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.about {
+    background: white;
+    margin: 20px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+.about {
+    color: #333; /* dark text */
+}
+.about h2 {
+    margin-bottom: 10px;
+    color: #6b4f3b;
+}
+
+
+.menu-header {
+    text-align: center;
+    margin: 20px;
+}
+
+.menu-header h2 {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #6b4f3b;
+    border-radius: 10px;
+    color: #6b4f3b;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.menu-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    height: auto;
+    max-height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.menu-item h3 {
+    margin: 10px 0;
+    color: #6b4f3b;
+}
+
+.menu-item p {
+    margin-bottom: 10px;
+}
+
+
+.contact-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 300px;
+    margin: 20px;
+    gap: 10px;
+}
+
+.contact-top div {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.map iframe {
+    border-radius: 10px;
+}
+
+
+.contact-form {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.contact-form h2 {
+    margin-bottom: 15px;
+    color: #6b4f3b;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+.contact-form button {
+    background-color: #6b4f3b;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #5a3f2e;
+}
+
+
+footer {
+    background-color: #6b4f3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #f5f1e6;
+    text-decoration: underline;
+}
+
+
+@media (max-width: 900px) {
+    .menu-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .image-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-top {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .image-row {
+        grid-template-columns: 1fr;
+    }
+}

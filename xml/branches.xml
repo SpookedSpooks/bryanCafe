@@ -1,0 +1,12 @@
+<!DOCTYPE branches SYSTEM "branches.dtd">
+<branches>
+
+    <branch id="1">
+        <name>ACBI Sydney Campus</name>
+        <address>Sydney, NSW, Australia</address>
+        <phone>(02) 1234 5678</phone>
+        <openingHours>Mon - Fri: 9am - 5pm</openingHours>
+        <mapLink>https://www.google.com/maps?q=Sydney+ACBI</mapLink>
+    </branch>
+
+</branches>

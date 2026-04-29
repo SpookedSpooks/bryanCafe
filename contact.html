@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+    <img src="/‫images/logo.jpg" class="logo">
+
+    <div class="nav-links">
+        <a href="index.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+
+<section class="contact-top">
+
+    <div id="branches"></div>
+
+    <div class="map">
+        <iframe 
+            src="https://www.google.com/maps?q=Sydney+ACBI&output=embed"
+            width="100%" 
+            height="100%" 
+            style="border:0;">
+        </iframe>
+    </div>
+
+</section>
+
+
+<section class="contact-form">
+    <h2>Enquiry Form</h2>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+
+<footer>
+    <p id="year"></p>
+    <a href="privacy.html" target="_blank">Privacy Policy</a>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

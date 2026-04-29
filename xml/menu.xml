@@ -1,0 +1,18 @@
+<!DOCTYPE menu SYSTEM "menu.dtd">
+<menu>
+
+    <item id="1">
+        <name>Margherita Pizza</name>
+        <description>Classic pizza with tomato and mozzarella.</description>
+        <price>12</price>
+        <image>pizza1.jpg</image>
+    </item>
+
+    <item id="2">
+        <name>Pepperoni Pizza</name>
+        <description>Pizza topped with pepperoni and cheese.</description>
+        <price>14</price>
+        <image>pizza2.jpg</image>
+    </item>
+
+</menu>
